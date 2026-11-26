@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ANTORIA – Ant Evolution & Colony Simulator</title><link rel="stylesheet" href="css/style.css"></head><body>
+<button id="menuBtn">☰</button>
+<nav id="side"><h1>🐜 ANTORIA</h1><p class="tag">Start Small. Build a Colony. Rule the Underground.</p>
+<button data-p="dash">Dashboard</button><button data-p="sim">Colony Simulator</button><button data-p="evo">Evolution Lab</button>
+<button data-p="enc">Encyclopedia</button><button data-p="triv">Ant Trivia</button><button data-p="quiz">Quiz</button><button data-p="prof">Profile</button></nav>
+<main>
+<section id="dash"><h2>Dashboard</h2><div id="stats" class="grid"></div><button class="go" data-p="sim">START COLONY</button></section>
+<section id="sim"><h2>Colony Simulator</h2>
+<div class="bar"><span id="hud"></span></div>
+<canvas id="cv" width="800" height="450"></canvas>
+<div class="bar"><button id="bW">Hatch Worker (5 food)</button><button id="bS">Hatch Soldier (10)</button><button id="bC">Hatch Scout (8)</button><button id="bP">Pause (Esc)</button></div>
+<p class="note">Workers fetch food (green dots) automatically. Soldiers defend the queen. Wasted food = no new ants. Protect the queen 👑.</p></section>
+<section id="evo"><h2>Evolution Lab</h2><p class="note">These are fictional game upgrades. Real evolution happens across populations over many generations, not in individual ants.</p><p>Points: <b id="pts"></b></p><div id="tree" class="grid"></div></section>
+<section id="enc"><h2>Ant Encyclopedia</h2><input id="q" placeholder="Search species…"><div id="species" class="grid"></div></section>
+<section id="triv"><h2>Did You Know?</h2><div id="fact" class="card"></div><button id="rnd">RANDOM FACT</button><button id="fav">♥ Favorite</button><p>Favorites: <span id="favs"></span></p></section>
+<section id="quiz"><h2>Quiz</h2><div id="qbox" class="card"></div></section>
+<section id="prof"><h2>Profile</h2><label>Player <input id="pn"></label> <label>Colony <input id="cn"></label><button id="sv">Save names</button><button id="rs" class="danger">Reset progress</button></section>
+</main>
+<script src="data/species.js"></script><script src="data/trivia.js"></script><script src="data/questions.js"></script>
+<script src="js/storage.js"></script><script src="js/evolution.js"></script><script src="js/simulator.js"></script><script src="js/app.js"></script></body></html>
