@@ -15,4 +15,3 @@ Progress saves to localStorage automatically. Reset it on the Profile page.
 ## Will add soon
 Underground room building, full missions/achievements, history timeline, anatomy explorer, life cycle, sound, full species list, 30+ trivia/quiz items, keyboard ant control, environment events. This is a first working core and has not been browser-tested.
 
-On Progress
